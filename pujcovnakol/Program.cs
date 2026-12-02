@@ -1,1 +1,2 @@
-﻿Console.WriteLine("Hello, World!");
+﻿JizdniKolo kolo = new("kolo");
+Elektrokolo elektro = new("Elektrokolo", 15);

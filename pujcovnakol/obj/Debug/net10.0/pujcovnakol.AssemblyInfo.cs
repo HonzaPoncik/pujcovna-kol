@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pujcovnakol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f136876a15680d0fc5208ae0e3d270201168fb95")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21021a1981d39f791a1c7f022b49df52025f4228")]
 [assembly: System.Reflection.AssemblyProductAttribute("pujcovnakol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pujcovnakol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
