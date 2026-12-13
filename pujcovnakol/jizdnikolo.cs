@@ -1,12 +1,4 @@
-public class JizdniKolo : DopravniProstredek
+class JizdniKolo(string nazev) : DopravniProstredek(nazev)
 {
-    public JizdniKolo(string nazev) : base(nazev)
-    {
-    }
-
-    public override decimal SpocitejCenu(int pocetHodin)
-    {
-        
-        throw new NotImplementedException();
-    }
+    public override decimal SpocitejCenu(int pocetHodin) => pocetHodin > 0 ? pocetHodin * 50m : 0m;
 }
